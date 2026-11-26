@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lux1984.github.io/voice-summary-cli/sitemap.xml
